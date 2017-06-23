@@ -1,5 +1,13 @@
 ## player:GetMoney() 
 when called on a player, returns the money stored in their wallet
+example:
+`local players = player.GetAll
+
+for k,v in pairs(players) do
+    print(v:nick().." : "..v:GetMoney())
+end`
+output
+`GamingMad101 : 1000`
 
 ## player:AddMoney(amount) 
 adds money to the players wallet
