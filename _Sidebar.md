@@ -1,5 +1,4 @@
-## GMOD  
-## Fraternity 
+## GMOD Fraternity 
 ***
 Introduction  
 [Home](https://github.com/GamingMad101/Gmod-Fraternity/wiki)  
